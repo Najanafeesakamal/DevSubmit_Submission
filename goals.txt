@@ -1,0 +1,4 @@
+cat > goals.txt << 'EDF'.
+1.To learn github and git.
+2.Understand branching,merging and pull request folder.
+3.Set up and run simple Node.js apps and debug environment issues.
